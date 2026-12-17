@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ABU BAKKAR OSMAN &style=for-the-badge&color=blue" />
+<img src="https://komarev.com/ghpvc/?username=ABU_BAKKAR_OSMAN &style=for-the-badge&color=blue" />
 
 </div>
 
