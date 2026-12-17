@@ -59,7 +59,7 @@ Hello! I'm Abu Bakkar Osman, passionate about Data Analytics and Business Intell
 |---|---|---|
 | [Excel Data Analysis](https://1drv.ms/f/c/9e79e135ca4a4ed4/IgDNF0-4arNUR6tsrf11Ll1-AYc-RsnA17cygA1LIXXuGpQ?e=2SxgGA) | Sales data analysis | Excel |
 | [Power BI Dashboard](https://1drv.ms/f/c/9e79e135ca4a4ed4/IgB5ITwbJLBhQ5uw9ijFOrP1Afv1vZOT1JCDYyES52sJuZw?e=6fZyt4) | Interactive business dashboard | Power BI |
-| [SQL Data Analysis](https://1drv.ms/f/c/9e79e135ca4a4ed4/IgAnhcV1mVDgQJJGfpOLQsQ7AWRei3C0zHE7CWEG7wU4myc?e=eR6hx3) | Database analysis | SQL |
+| [SQL Data Analysis](https://1drv.ms/f/c/9e79e135ca4a4ed4/IgDNF0-4arNUR6tsrf11Ll1-AYc-RsnA17cygA1LIXXuGpQ?e=8PnZx9) | Database analysis | SQL |
 
 > 💡 To add a new project, create a GitHub repository and add its link in this section.
 
